@@ -1,1 +1,1 @@
-# training-2
+# training- session 2
